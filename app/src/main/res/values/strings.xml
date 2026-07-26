@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">家居磁贴</string>
+    <!-- English: Home Tile -->
+    <string name="tile_label">家居</string>
+</resources>
